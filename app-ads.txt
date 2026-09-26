@@ -1,0 +1,2 @@
+# Google AdMob app-ads.txt for Smart EMI & Loan Calculator
+google.com, pub-9404624634204105, DIRECT, f08c47fec0942fa0
